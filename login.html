@@ -1,0 +1,29 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gas System - Login</title>
+<link rel="stylesheet" href="style.css">
+</head><body>
+<div class="container">
+  <div class="header">
+    <div class="logo"><div class="mark">GS</div><div><h2 style="margin:0;color:var(--primary)">MyGas</h2><div class="small">Secure Gas Booking</div></div></div>
+    <div class="lang"><button class="btn" onclick="go('register.html')">Register</button></div>
+  </div>
+
+  <div class="auth-box card">
+    <h3 class="center">Sign In</h3>
+    <form onsubmit="validateLogin(event)">
+      <label class="small">Email</label>
+      <input id="login-email" type="email" placeholder="you@example.com" required>
+      <label class="small">Password</label>
+      <input id="login-pass" type="password" placeholder="••••••" required>
+      <div style="margin-top:12px" class="center"><button class="btn" type="submit">Sign In</button></div>
+    </form>
+    <p class="center small" style="margin-top:12px">New user? <a href="register.html">Create account</a></p>
+  </div>
+
+  <div class="footer small center">Built with ❤️ — Royal Blue & Orange Theme</div>
+</div>
+<script src="script.js"></script>
+</body></html>

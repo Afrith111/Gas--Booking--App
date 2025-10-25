@@ -1,0 +1,25 @@
+<!doctype html>
+<html><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Booking Details</title>
+<link rel="stylesheet" href="style.css">
+</head><body onload="loadBooking()">
+<div class="container">
+  <div class="header"><div class="logo"><div class="mark">GS</div><div><h2 style="margin:0;color:var(--primary)">MyGas</h2><div class="small">Confirm booking</div></div></div><div class="lang"><button class="btn" onclick="go('gas-option.html')">Change</button></div></div>
+
+  <div class="card">
+    <h3>Booking Summary</h3>
+    <div class="kv"><div class="small">Selected Gas</div><div id="sel-gas">-</div></div>
+    <div class="kv"><div class="small">Delivery Address</div><div>Use your registered address</div></div>
+    <div class="kv"><div class="small">Delivery Date</div><div><input type="date" id="del-date"></div></div>
+
+    <div class="actions center">
+      <button class="btn" onclick="go('payment.html')">Proceed to Payment</button>
+      <button class="btn" style="background:#6b7280" onclick="go('gas-option.html')">Back</button>
+    </div>
+  </div>
+
+  <div class="footer small center">You can change the delivery date before payment</div>
+</div>
+<script src="script.js"></script>
+</body></html>

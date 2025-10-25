@@ -1,0 +1,39 @@
+<!doctype html>
+<html><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Choose Gas Type</title>
+<link rel="stylesheet" href="style.css">
+</head><body>
+<div class="container">
+  <div class="header"><div class="logo"><div class="mark">GS</div><div><h2 style="margin:0;color:var(--primary)">MyGas</h2><div class="small">Select your gas type</div></div></div><div class="lang"><button class="btn" onclick="go('login.html')">Logout</button></div></div>
+
+  <div class="card">
+    <h3>Choose Gas Option</h3>
+    <div class="grid">
+      <div id="domestic" class="gas-card" onclick="selectGas('domestic')">
+        <img src="images/domestic.svg" alt="domestic">
+        <h4>Domestic LPG</h4>
+        <div class="small">13kg cylinder</div>
+      </div>
+      <div id="commercial" class="gas-card" onclick="selectGas('commercial')">
+        <img src="images/commercial.svg" alt="commercial">
+        <h4>Commercial</h4>
+        <div class="small">For restaurants & shops</div>
+      </div>
+      <div id="png" class="gas-card" onclick="selectGas('png')">
+        <img src="images/png.svg" alt="png">
+        <h4>PNG</h4>
+        <div class="small">Piped Natural Gas</div>
+      </div>
+    </div>
+
+    <div class="actions center">
+      <button class="btn" onclick="proceedBooking()">Proceed to Booking</button>
+      <button class="btn" style="background:var(--primary)" onclick="go('register.html')">Back</button>
+    </div>
+  </div>
+
+  <div class="footer small center">Select one to continue</div>
+</div>
+<script src="script.js"></script>
+</body></html>
